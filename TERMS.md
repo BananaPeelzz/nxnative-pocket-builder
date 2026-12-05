@@ -37,4 +37,4 @@ These terms may be updated from time to time. Continued use of the App after cha
 
 ## 9. Contact
 
-For questions about these terms, contact: YOUR_EMAIL@example.com
+For questions about these terms, contact: dhunganasujan54@gmail.com
